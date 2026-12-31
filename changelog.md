@@ -1,1 +1,2 @@
-Added 34 more recipes to convert Dense Covered Cables and Smart Dense Cables back to Covered Cables and Smart Cables
+1.0.0:
+- Port to 26.x
