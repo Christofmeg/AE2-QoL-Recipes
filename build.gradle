@@ -8,7 +8,7 @@ plugins {
 }
 
 base {
-    archivesName = "${mod_id}-${project.name}-${neoforge_supported_versions}"
+    archivesName = "${mod_id}-neoforge-${neoforge_supported_versions}-${mod_version}"
 }
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
