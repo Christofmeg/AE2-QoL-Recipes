@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "ae2:orange_glass_cable"
-    },
-    {
-      "item": "minecraft:orange_wool"
-    }
+    "ae2:orange_glass_cable",
+    "minecraft:orange_wool"
   ],
   "result": {
     "id": "ae2:orange_covered_cable"

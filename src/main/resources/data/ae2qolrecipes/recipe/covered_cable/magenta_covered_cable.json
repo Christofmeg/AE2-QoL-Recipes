@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "ae2:magenta_glass_cable"
-    },
-    {
-      "item": "minecraft:magenta_wool"
-    }
+    "ae2:magenta_glass_cable",
+    "minecraft:magenta_wool"
   ],
   "result": {
     "id": "ae2:magenta_covered_cable"

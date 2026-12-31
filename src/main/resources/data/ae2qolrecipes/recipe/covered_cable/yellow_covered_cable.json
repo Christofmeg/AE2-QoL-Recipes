@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "ae2:yellow_glass_cable"
-    },
-    {
-      "item": "minecraft:yellow_wool"
-    }
+    "ae2:yellow_glass_cable",
+    "minecraft:yellow_wool"
   ],
   "result": {
     "id": "ae2:yellow_covered_cable"

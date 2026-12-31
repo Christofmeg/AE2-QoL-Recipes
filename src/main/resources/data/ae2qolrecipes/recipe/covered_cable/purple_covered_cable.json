@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "ae2:purple_glass_cable"
-    },
-    {
-      "item": "minecraft:purple_wool"
-    }
+    "ae2:purple_glass_cable",
+    "minecraft:purple_wool"
   ],
   "result": {
     "id": "ae2:purple_covered_cable"

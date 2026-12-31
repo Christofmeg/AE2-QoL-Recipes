@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "ae2:cyan_glass_cable"
-    },
-    {
-      "item": "minecraft:cyan_wool"
-    }
+    "ae2:cyan_glass_cable",
+    "minecraft:cyan_wool"
   ],
   "result": {
     "id": "ae2:cyan_covered_cable"

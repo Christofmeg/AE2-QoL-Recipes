@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "ae2:white_covered_dense_cable"
-    }
+    "ae2:white_covered_dense_cable"
   ],
   "result": {
     "id": "ae2:white_covered_cable",

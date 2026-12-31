@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "ae2:white_glass_cable"
-    },
-    {
-      "item": "minecraft:white_wool"
-    }
+    "ae2:white_glass_cable",
+    "minecraft:white_wool"
   ],
   "result": {
     "id": "ae2:white_covered_cable"

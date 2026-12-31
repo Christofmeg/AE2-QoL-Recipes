@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "tag": "ae2:covered_cable"
-    },
-    {
-      "tag": "c:dyes/magenta"
-    }
+    "#ae2:covered_cable",
+    "#c:dyes/magenta"
   ],
   "result": {
     "id": "ae2:magenta_covered_cable"
