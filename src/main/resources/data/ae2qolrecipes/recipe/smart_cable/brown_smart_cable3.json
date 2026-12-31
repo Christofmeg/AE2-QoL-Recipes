@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "ae2:fluix_glass_cable"
-    },
-    {
-      "tag": "c:dusts/redstone"
-    },
-    {
-      "tag": "c:dusts/glowstone"
-    },
-    {
-      "item": "minecraft:brown_wool"
-    }
+    "ae2:fluix_glass_cable",
+    "#c:dusts/redstone",
+    "#c:dusts/glowstone",
+    "minecraft:brown_wool"
   ],
   "result": {
     "id": "ae2:brown_smart_cable"

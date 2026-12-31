@@ -7,12 +7,8 @@
     "CCC"
   ],
   "key": {
-    "D": {
-      "tag": "c:dyes/yellow"
-    },
-    "C": {
-      "tag": "ae2:smart_dense_cable"
-    }
+    "D": "#c:dyes/yellow",
+    "C": "#ae2:smart_dense_cable"
   },
   "result": {
     "id": "ae2:yellow_smart_dense_cable",

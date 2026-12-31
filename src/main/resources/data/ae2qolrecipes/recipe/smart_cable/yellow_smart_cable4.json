@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "tag": "ae2:smart_cable"
-    },
-    {
-      "tag": "c:dyes/yellow"
-    }
+    "#ae2:smart_cable",
+    "#c:dyes/yellow"
   ],
   "result": {
     "id": "ae2:yellow_smart_cable"

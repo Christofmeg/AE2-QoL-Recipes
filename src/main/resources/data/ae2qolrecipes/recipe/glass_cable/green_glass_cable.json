@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "tag": "ae2:glass_cable"
-    },
-    {
-      "tag": "c:dyes/green"
-    }
+    "#ae2:glass_cable",
+    "#c:dyes/green"
   ],
   "result": {
     "id": "ae2:green_glass_cable"

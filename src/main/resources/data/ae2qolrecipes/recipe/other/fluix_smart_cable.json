@@ -7,12 +7,8 @@
     "CCC"
   ],
   "key": {
-    "C": {
-      "tag": "ae2:smart_cable"
-    },
-    "D": {
-      "tag": "ae2:can_remove_color"
-    }
+    "C": "#ae2:smart_cable",
+    "D": "#ae2:can_remove_color"
   },
   "result": {
     "id": "ae2:fluix_smart_cable",

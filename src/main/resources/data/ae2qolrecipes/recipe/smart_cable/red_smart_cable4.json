@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "tag": "ae2:smart_cable"
-    },
-    {
-      "tag": "c:dyes/red"
-    }
+    "#ae2:smart_cable",
+    "#c:dyes/red"
   ],
   "result": {
     "id": "ae2:red_smart_cable"

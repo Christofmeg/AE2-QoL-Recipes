@@ -6,9 +6,7 @@
     "CC"
   ],
   "key": {
-    "C": {
-      "item": "ae2:green_smart_cable"
-    }
+    "C": "ae2:green_smart_cable"
   },
   "result": {
     "id": "ae2:green_smart_dense_cable"

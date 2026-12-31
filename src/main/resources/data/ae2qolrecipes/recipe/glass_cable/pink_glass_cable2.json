@@ -7,12 +7,8 @@
     "CCC"
   ],
   "key": {
-    "D": {
-      "tag": "c:dyes/pink"
-    },
-    "C": {
-      "tag": "ae2:glass_cable"
-    }
+    "D": "#c:dyes/pink",
+    "C": "#ae2:glass_cable"
   },
   "result": {
     "id": "ae2:pink_glass_cable",

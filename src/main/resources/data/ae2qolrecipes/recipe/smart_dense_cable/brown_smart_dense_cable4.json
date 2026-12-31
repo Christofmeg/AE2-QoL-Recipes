@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "ae2:brown_covered_dense_cable"
-    },
-    {
-      "tag": "c:dusts/redstone"
-    },
-    {
-      "tag": "c:dusts/glowstone"
-    }
+    "ae2:brown_covered_dense_cable",
+    "#c:dusts/redstone",
+    "#c:dusts/glowstone"
   ],
   "result": {
     "id": "ae2:brown_smart_dense_cable"
