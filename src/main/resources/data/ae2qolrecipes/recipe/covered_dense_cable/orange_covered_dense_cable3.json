@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "tag": "ae2:covered_dense_cable"
-    },
-    {
-      "tag": "c:dyes/orange"
-    }
+    "#ae2:covered_dense_cable",
+    "#c:dyes/orange"
   ],
   "result": {
     "id": "ae2:orange_covered_dense_cable"
