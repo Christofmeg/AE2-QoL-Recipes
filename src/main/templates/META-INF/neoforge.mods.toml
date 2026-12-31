@@ -1,19 +1,17 @@
-modLoader="javafml"
-loaderVersion="${neoforge_loader_version_range}"
 issueTrackerURL="https://github.com/Christofmeg/AE2-QoL-Recipes/issues"
-license="${license}"
+license="${mod_license}"
 [[mods]]
     modId="${mod_id}"
-    version="${version}"
+    version="${mod_version}"
     displayName="${mod_name}"
     displayURL="https://github.com/Christofmeg/AE2-QoL-Recipes"
-    logoFile="icon.png"
-    authors="${mod_authors}"
-    description='''${description}'''
+    logoFile= "icon.png"
+    authors="Christofmeg, Lafen99"
+    description='''${mod_description}'''
 [[dependencies.${mod_id}]]
     modId="neoforge"
     type="required"
-    versionRange="${neoforge_version_range}"
+    versionRange="[${neo_version},)"
     ordering="NONE"
     side="BOTH"
 [[dependencies.${mod_id}]]
